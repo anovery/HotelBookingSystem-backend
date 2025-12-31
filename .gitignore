@@ -1,0 +1,61 @@
+# 依赖目录
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json  # 如果团队使用yarn，忽略这个
+yarn.lock  # 如果团队使用npm，忽略这个
+
+# 环境变量文件
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+.env*.local
+
+# 日志文件
+logs/
+*.log
+
+# 操作系统生成的文件
+.DS_Store  # macOS
+Thumbs.db  # Windows
+Desktop.ini
+
+# 编辑器配置
+.vscode/  # VSCode（或者只忽略部分，保留settings.json）
+.idea/  # WebStorm/IntelliJ
+*.swp
+*.swo
+*~
+
+# 构建输出
+dist/
+build/
+out/
+
+# 测试覆盖率报告
+coverage/
+.nyc_output/
+
+# 临时文件
+tmp/
+temp/
+*.tmp
+
+# 上传文件目录
+uploads/
+public/uploads/
+
+# 数据库文件（如果使用SQLite等）
+*.sqlite
+*.sqlite3
+*.db
+
+# 缓存
+.cache/
+.parcel-cache/
+
+# 其他
+.npmrc  # 如果包含私有token
